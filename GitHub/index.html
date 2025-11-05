@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Link Profile Social</title>
+
+        <style>
+            .body{
+            height: 100%;          /* fa sì che occupino tutta la pagina */
+            margin: 0;             /* toglie margini di default */
+            padding: 0;
+            background-color: rgb(10, 10, 10);
+            }
+            .conteiner{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            }
+
+           .conteiner2{
+            background-color: rgb(29, 29, 29);
+            border-radius: 15px;
+            width: 400px;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: center;
+            padding-top: 50px;
+            
+           }
+
+           .Img-Profile{
+            width: 100px;
+            height: 100px;
+            border-radius: 70px;
+            object-fit: cover;
+            margin-top: 0;
+            
+           }
+
+           .nome{
+            font-size: 25px;
+            font-family: sans-serif;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 0px;
+           }
+
+           .descrizione{
+            font-size: 15px;
+            font-family: sans-serif;
+            font-weight: bold;
+            color: rgb(131, 179, 109);
+            margin-bottom: 10px;
+           }
+
+           .bio{
+            font-size: 15px;
+            font-family: sans-serif;
+            color: white;
+            margin-bottom: 20px;
+           }
+
+           .button{
+            background-color: rgb(63, 63, 63);
+            border: none;
+            border-radius: 8px;
+            padding: 10px;
+            width: 300px;
+            font-weight: bold;
+            font-size: 13px;
+            font-family: sans-serif;
+            margin-bottom: 15px;
+            color: white;
+            cursor: pointer;
+            transition: 0.15s;
+           }
+
+           .button:hover{
+             box-shadow: 5px 5px 15px rgba(0,0,0, 0.15);
+             background-color: white;
+             color: rgb(63, 63, 63);
+             font-weight: bold;
+           }
+
+           .button:active{
+            background-color: rgb(194, 193, 193);
+           }
+
+        </style>
+    </head>
+    
+    <body class="body">
+        <div class="conteiner">
+            <div class="conteiner2">
+            <img class="Img-Profile" src="FotoProfilo.jpg">
+            <p class="nome">Gioele Vattimo</p>
+            <p class="descrizione">Scalea, Italy</p>
+            <p class="bio">Questa pagina Web che vedi me la sono fatta da solo :)</p>
+            <a href="https://www.instagram.com/vattimo.gioele/"><button class="button">Instagram</button></a>
+            <a href="https://www.tiktok.com/@_giovatt_?is_from_webapp=1&sender_device=pc"><button class="button">TikTok</button></a>
+            <a href="https://open.spotify.com/user/21uaxhaq3icbszxalfk4b332q?si=7553553194af4cd4"><button class="button">Spotify</button></a>
+            <a href="https://www.facebook.com/profile.php?id=100009823635924&locale=it_IT"><button class="button">Facebook</button></a>
+
+            </div>
+        </div>
+    </body>
+</html>
